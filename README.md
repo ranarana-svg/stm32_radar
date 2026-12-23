@@ -2,7 +2,6 @@
 # STM32F103C8T6 + R60ABD1 毫米波雷达 非接触心率呼吸监测
 STM32F103C8T6 + R60ABD1 Millimeter Wave Radar Non-contact Heart & Respiration Monitor
 
-> Click below to switch language | 点击切换文档语言
 <details open>
 <summary>🇨🇳 中文文档</summary>
 
